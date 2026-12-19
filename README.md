@@ -2,9 +2,11 @@
 
 Музыкальный плеер для Windows. Музыка из SoundCloud, главная с подборками, поиск, плейлисты, плавающий плеер и статус «Слушает Sonara» в Discord.
 
+Sonara Music — продукт AETHRON. В корпорацию также входит [FORA Tweaks](https://electrontweaks.shop/electron-tweaks) — настройка Windows и игровые профили. Продукты независимы: для Sonara Music лицензия FORA PRO не нужна.
+
 ## Скачать
 
-Последняя версия лежит в [Releases](https://github.com/revolverss/Sonara/releases/latest), файл `Sonara-Setup-2.1.0.exe`.
+Последняя версия лежит в [Releases](https://github.com/revolverss/Sonara/releases/latest), файл `Sonara-Setup-2.1.1.exe`.
 
 ## Установка
 
