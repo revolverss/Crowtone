@@ -1,17 +1,17 @@
-# Sonara
+# Crowtone
 
-Музыкальный плеер для Windows. Музыка из SoundCloud и ссылки Spotify в официальном плеере Spotify, главная с подборками и «Spotify для тебя», поиск, плейлисты, плавающий плеер и статус «Слушает Sonara» в Discord.
+Музыкальный плеер для Windows, раньше назывался Sonara. Поиск, рекомендации и плейлисты из каталога Spotify без аккаунта и Premium, вкладка с твоей музыкой из SoundCloud, своя медиатека, тексты песен, радио, мини-плеер и статус «Слушает Crowtone» в Discord.
 
-Sonara Music — продукт AETHRON. В корпорацию также входит [FORA Tweaks](https://electrontweaks.shop/electron-tweaks) — настройка Windows и игровые профили. Продукты независимы: для Sonara Music лицензия FORA PRO не нужна.
+Crowtone — продукт AETHRON. В корпорацию также входит [FORA Tweaks](https://electrontweaks.shop/electron-tweaks) — настройка Windows и игровые профили. Продукты независимы: для Crowtone лицензия FORA PRO не нужна.
 
 ## Скачать
 
-Последняя версия лежит в [Releases](https://github.com/revolverss/Sonara/releases/latest), файл `Sonara-Setup-2.2.0.exe`.
+Последняя версия лежит в [Releases](https://github.com/revolverss/Sonara/releases/latest), файл `Crowtone-Setup-2.2.5.exe`. Ставится поверх Sonara, профиль и плейлисты сохраняются.
 
 ## Установка
 
 1. Запусти установщик. Он без цифровой подписи, поэтому Windows SmartScreen может показать предупреждение. Нажми «Подробнее», затем «Выполнить в любом случае».
-2. Права администратора не нужны. Sonara ставится в `%LOCALAPPDATA%\Programs\Sonara`, ярлык появится в меню «Пуск».
+2. Права администратора не нужны. Crowtone ставится в `%LOCALAPPDATA%\Programs\Crowtone`, а поверх Sonara — в её прежнюю папку. Ярлык появится в меню «Пуск».
 3. Зарегистрируйся: почта, пароль и код из письма. Галочка «Запомнить вход на этом ПК» избавляет от входа при каждом запуске.
 
 ## Что нужно
