@@ -6,7 +6,7 @@ Crowtone — продукт AETHRON. В корпорацию также вход
 
 ## Скачать
 
-Последняя версия лежит в [Releases](https://github.com/revolverss/Crowtone/releases/latest), файл `Crowtone-Setup-2.2.5.exe`. Ставится поверх Sonara, профиль и плейлисты сохраняются.
+Последняя версия лежит в [Releases](https://github.com/revolverss/Crowtone/releases/latest), файл `Crowtone-Setup-X.Y.Z.exe`. Ставится поверх Sonara, профиль и плейлисты сохраняются.
 
 ## Установка
 
